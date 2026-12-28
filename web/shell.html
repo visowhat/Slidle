@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+	<meta name="theme-color" content="#edf7f0">
+	<meta name="description" content="轻点配对，滑动推砖，挑战十分钟清空棋盘！">
+	<meta name="apple-mobile-web-app-capable" content="yes">
+	<meta name="apple-mobile-web-app-status-bar-style" content="default">
+	<title>$GODOT_PROJECT_NAME</title>
+	<style>
+		html, body { width: 100%; height: 100%; margin: 0; overflow: hidden; background: #edf7f0; }
+		body { min-height: 100svh; min-height: 100dvh; overscroll-behavior: none; touch-action: none; }
+		canvas { display: block; width: 100%; height: 100%; outline: none; }
+		#loading { position: fixed; inset: 0; display: grid; place-items: center; color: #29454c; font: 600 18px system-ui, sans-serif; }
+		#loading[hidden] { display: none; }
+	</style>
+	$GODOT_HEAD_INCLUDE
+</head>
+<body>
+	<div id="loading">滑滑乐</div>
+	<canvas id="canvas" tabindex="0" aria-label="滑滑乐游戏画面"></canvas>
+	<script src="$GODOT_URL"></script>
+	<script>
+		const loading = document.getElementById("loading");
+		const engine = new Engine($GODOT_CONFIG);
+		engine.startGame({ canvas: document.getElementById("canvas"), canvasResizePolicy: 2 })
+			.then(() => { loading.hidden = true; })
+			.catch((error) => {
+				loading.textContent = "游戏加载失败，请刷新后重试";
+				console.error(error);
+			});
+	</script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+status: draft
+screens:
+  - id: play
+    priority: must-have
+    purpose: 配对清盘
+    entry_points: [home, levels, results]
+    primary_actions: [配对, 推砖, 撤销]
+    dependencies: [board_model, tile_token]
+    layout: 顶部时间与连消，中央棋盘，底部工具
+    components: [board, timer, tools]
+    states: [active, choosing, animating, paused, complete]
+    edge_cases: [死局, 计时结束, 动画中撤销]
+    data_needs: [cells, modifiers, turns, combo_count]
+  - id: tutorial
+    priority: must-have
+    purpose: 演示首次遇到的特殊砖
+    entry_points: [play, catalog]
+    primary_actions: [确认, 返回图鉴]
+    dependencies: [tile_token, special_demo]
+    layout: 标题、循环棋盘、规则、底部确认
+    components: [demo, caption, rules, action]
+    states: [first_visit, replay]
+    edge_cases: [旧存档混合关, 未确认退出]
+    data_needs: [special_id, seen_tutorials]
+  - id: levels
+    priority: must-have
+    purpose: 选择关卡或查规则
+    entry_points: [home, results, catalog]
+    primary_actions: [进入关卡, 打开图鉴, 返回]
+    dependencies: [progress]
+    layout: 顶部右侧问号和五列关卡网格
+    components: [help, level_grid]
+    states: [unlocked, locked]
+    edge_cases: [点击未解锁关卡]
+    data_needs: [unlocked_level, best_stars]
+  - id: catalog
+    priority: must-have
+    purpose: 查看已解锁砖种
+    entry_points: [levels, tutorial]
+    primary_actions: [回看, 返回选关]
+    dependencies: [special_tiles, tutorial]
+    layout: 一至四行图文或空态，底部返回
+    components: [list, tile_token, action]
+    states: [empty, populated]
+    edge_cases: [无解锁项]
+    data_needs: [unlocked_level]

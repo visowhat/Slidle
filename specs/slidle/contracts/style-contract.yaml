@@ -1,0 +1,8 @@
+status: draft
+canvas: [540, 960]
+locale: zh-CN
+font: SlidleUI
+board: {side: 480, columns: [6, 8, 10]}
+colors: {ink: "#29454c", surface: "#fffaf0", action: "#ff7467"}
+tiles: {star: 金底星标倍率, ice: 蓝色透明冰层, hidden: 紫色问号背面, random: 红橙换面倒数}
+motion: {in_game_seconds: 0.23, tutorial: loop}

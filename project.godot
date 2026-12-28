@@ -1,0 +1,34 @@
+; Engine configuration file.
+; Slidle is a portrait-first, offline-friendly tile sliding puzzle.
+
+config_version=5
+
+[application]
+
+config/name="滑滑乐 Slidle"
+config/description="轻点配对，滑动推砖，挑战十分钟清空棋盘！"
+run/main_scene="res://scenes/main.tscn"
+config/features=PackedStringArray("4.7", "GL Compatibility")
+config/icon="res://assets/branding/slidle-icon.svg"
+
+[display]
+
+window/size/viewport_width=540
+window/size/viewport_height=960
+window/size/window_width_override=432
+window/size/window_height_override=768
+window/size/resizable=true
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[input_devices]
+
+pointing/emulate_mouse_from_touch=true
+pointing/emulate_touch_from_mouse=true
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/default_filters/use_nearest_mipmap_filter=false
+environment/defaults/default_clear_color=Color(0.929412, 0.964706, 0.941176, 1)

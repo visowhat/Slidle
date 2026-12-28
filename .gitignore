@@ -1,0 +1,8 @@
+.godot/
+dist/
+build/
+tmp/
+ref/*.mp4
+*.translation
+*.import
+!assets/mahjong.svg.import

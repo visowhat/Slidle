@@ -1,0 +1,231 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="800" viewBox="0 0 900 500">
+  <defs>
+    <g id="wan" fill="#d92332">
+      <path d="M20 50h14l-1-5 9 1v4h16l1-5 9 1-2 4h6l4-3 5 7H65l-1 4h-7v-4H43v4h-7l-1-4H22z"/>
+      <path fill-rule="evenodd" d="M28 59h39l3-2 4 4-2 14h-7v-1H36v1h-7z M36 62v3h29v-3z M36 68v3h29v-3z"/>
+      <path d="M46 61h8v23h-8z M23 76l8 1h39l3-2 6 4-2 11q-1 5-9 5l-5-6 7 1 1-9H31l-1 13h-7z"/>
+      <path d="M34 85l25-2-2-2 5-1 6 7-6 3-1-3-25 4z"/>
+    </g>
+    <g id="pip">
+      <circle r="12"/>
+      <circle r="6.6" fill="none" stroke="#fffdf1" stroke-width="2.6"/>
+    </g>
+    <g id="two-pips">
+      <use xlink:href="#pip" x="-14"/><use xlink:href="#pip" x="14"/>
+    </g>
+    <g id="three-pips">
+      <use xlink:href="#pip" x="-27"/><use xlink:href="#pip"/><use xlink:href="#pip" x="27"/>
+    </g>
+    <g id="stick">
+      <path d="M-5-10H5V10H-5z M-8-12H8v5H-8z M-7-2H7v4H-7z M-8 7H8v5H-8z"/>
+      <path d="M-2-7v5m0 4v5" stroke="#fffdf1" stroke-width="2" opacity=".7"/>
+    </g>
+    <g id="two-sticks">
+      <use xlink:href="#stick" x="-13"/><use xlink:href="#stick" x="13"/>
+    </g>
+    <g id="three-sticks">
+      <use xlink:href="#stick" x="-23"/><use xlink:href="#stick"/><use xlink:href="#stick" x="23"/>
+    </g>
+  </defs>
+
+  <!-- Characters: dark brush numerals above the vermilion seal. -->
+  <g fill="#132b40">
+    <g>
+      <path d="M19 22q24 0 51-4l11 6-3 4q-32-1-54 4z"/>
+      <use xlink:href="#wan"/>
+    </g>
+    <g transform="translate(100 0)">
+      <path d="M28 13l34-4 9 5-2 3-36 4z M18 32l53-5 10 6-3 4q-31-1-55 4z"/>
+      <use xlink:href="#wan"/>
+    </g>
+    <g transform="translate(200 0)">
+      <path d="M26 10l37-4 9 5-3 3-39 3z M31 21l29-3 8 5-3 3-30 2z M18 34l53-5 10 6-3 3q-29-1-55 4z"/>
+      <use xlink:href="#wan"/>
+    </g>
+    <g transform="translate(300 0)">
+      <path fill-rule="evenodd" d="M21 9l9 2 39-2 4-2 7 5-5 29-8-1v-2H32v3l-8-1z M31 17l1 15h35l2-17z"/>
+      <path d="M39 14h8q1 14-15 17 8-8 7-17z M52 14h8v9l9 1-2 5H57q-5 0-5-5z"/>
+      <use xlink:href="#wan"/>
+    </g>
+    <g transform="translate(400 0)">
+      <path d="M24 9l42-3 8 5-3 3-47 2z M43 13h10l-9 24H34z M27 21l34-3 4-2 7 5-4 15H58l3-11-32 3z M18 35l54-4 10 6-2 3-58 2z"/>
+      <use xlink:href="#wan"/>
+    </g>
+    <g transform="translate(500 0)">
+      <path d="M42 6l13 1 4 9-10 2z M19 17l50-4 11 6-3 4q-30-1-54 3z M36 25l10 5q-9 10-25 12z M56 25q20 4 22 14l-9 3z"/>
+      <use xlink:href="#wan"/>
+    </g>
+    <g transform="translate(600 0)">
+      <path d="M17 22l52-10 11 5-3 4q-29 2-54 9z M37 6l12 2-1 22q0 4 6 4l12-1 5-9 6 13q-3 5-25 5-15 0-15-9z"/>
+      <use xlink:href="#wan"/>
+    </g>
+    <g transform="translate(700 0)">
+      <path d="M32 12l12 3q-6 19-29 27 13-14 17-30z M49 9l11-2q7 18 26 27l-15 7Q57 29 49 9z"/>
+      <use xlink:href="#wan"/>
+    </g>
+    <g transform="translate(800 0)">
+      <path d="M36 6l12 1q-2 30-30 36Q36 28 36 6z M20 18l40-5 5-3 8 5-7 16q-1 4 6 2l5-11 5 15q-2 5-15 5-15 0-12-11l4-11-35 6z"/>
+      <use xlink:href="#wan"/>
+    </g>
+  </g>
+
+  <!-- East, south, west, north, red, green and white dragons. -->
+  <g transform="translate(0 100)" fill="none" stroke="#132b40" stroke-width="8" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M16 21l68-3 M25 33l51-2-1 26H26z M27 45l47-1 M50 12v77 M46 58Q32 75 13 81 M55 58q15 17 32 20"/>
+    <path transform="translate(100 0)" d="M17 24l66-3 M50 12l-3 24 M20 86V38l60-2v50l-11-2 M36 47l5 9 M64 46l-5 10 M32 57l35-1 M32 70l35-1 M50 57v26"/>
+    <path transform="translate(200 0)" d="M16 19l68-3 M20 84V39l60-2-1 46 M21 80l57-1 M41 20v18q0 20-15 28 M58 19v37q0 6 8 5l12-1"/>
+    <path transform="translate(300 0)" d="M15 38l23-2 M39 16v69 M14 75l24-13 M59 14v61q0 8 10 8h8q8 0 9-16 M60 49l23-20"/>
+    <path transform="translate(400 0)" stroke="#d92332" stroke-width="10" d="M18 65V31l64-2v34 M19 60l62-2 M50 11v78"/>
+    <g transform="translate(500 0)" stroke="#00744e" stroke-width="7">
+      <path d="M22 17l23-2Q36 34 12 43 M16 26l11 7 M55 14q10 18 33 25 M74 14l-10 9 M84 23l-10 8 M35 36l30-1"/>
+      <path d="M19 47l23-1-2 12-18 1-2 11 22-1-5 17-12-2 M50 59q8-5 8-14h14v9q0 5 12 3 M55 65l22-1Q70 80 51 87 M57 68q9 12 27 17"/>
+    </g>
+    <g transform="translate(600 0)">
+      <rect x="21" y="13" width="58" height="74" rx="4" stroke="#1753a0"/>
+      <rect x="29" y="21" width="42" height="58" rx="1" stroke-width="2.5" stroke="#1975b1"/>
+      <path d="M40 13h20 M40 87h20 M21 38v24 M79 38v24" stroke="#199eb4" stroke-linecap="butt"/>
+    </g>
+  </g>
+  <!-- Dots. -->
+  <g transform="translate(0 200)" fill="#007551">
+    <g transform="translate(50 50)">
+      <circle r="40" fill="#15518c"/>
+      <circle r="32" fill="#007551" stroke="#fffdf1" stroke-width="3"/>
+      <path d="M0-31v62M-31 0h62M-22-22l44 44M22-22l-44 44" stroke="#fffdf1" stroke-width="3"/>
+      <circle r="21" fill="#d92332" stroke="#fffdf1" stroke-width="4"/>
+      <circle r="8" fill="#ffcf57"/>
+    </g>
+    <g transform="translate(150 50) scale(1.55)">
+      <use xlink:href="#pip" y="-14"/><use xlink:href="#pip" y="14" fill="#15518c"/>
+    </g>
+    <g transform="translate(250 50) scale(1.24)">
+      <use xlink:href="#pip" x="-20" y="-20" fill="#15518c"/><use xlink:href="#pip" fill="#d92332"/><use xlink:href="#pip" x="20" y="20"/>
+    </g>
+    <g transform="translate(350 50) scale(1.38)">
+      <use xlink:href="#pip" x="-15" y="-15"/><use xlink:href="#pip" x="15" y="15"/>
+      <use xlink:href="#pip" x="15" y="-15" fill="#15518c"/><use xlink:href="#pip" x="-15" y="15" fill="#15518c"/>
+    </g>
+    <g transform="translate(450 50) scale(1.18)">
+      <use xlink:href="#pip" x="-21" y="-21"/><use xlink:href="#pip" x="21" y="21"/>
+      <use xlink:href="#pip" x="21" y="-21" fill="#15518c"/><use xlink:href="#pip" x="-21" y="21" fill="#15518c"/>
+      <use xlink:href="#pip" fill="#d92332"/>
+    </g>
+    <g transform="translate(550 50) scale(1.04)">
+      <use xlink:href="#two-pips" y="-28" fill="#d92332"/><use xlink:href="#two-pips" y="1"/><use xlink:href="#two-pips" y="28"/>
+    </g>
+    <g transform="translate(650 50) scale(.94)">
+      <use xlink:href="#pip" x="-27" y="-33"/><use xlink:href="#pip" y="-24"/><use xlink:href="#pip" x="27" y="-15"/>
+      <use xlink:href="#two-pips" y="7" fill="#d92332"/><use xlink:href="#two-pips" y="34" fill="#d92332"/>
+    </g>
+    <g transform="translate(750 50) scale(.84)" fill="#15518c">
+      <use xlink:href="#two-pips" y="-39"/><use xlink:href="#two-pips" y="-13"/>
+      <use xlink:href="#two-pips" y="13"/><use xlink:href="#two-pips" y="39"/>
+    </g>
+    <g transform="translate(850 50) scale(1.04)">
+      <use xlink:href="#three-pips" y="-27"/>
+      <use xlink:href="#three-pips" fill="#d92332"/>
+      <use xlink:href="#three-pips" y="27" fill="#15518c"/>
+    </g>
+  </g>
+
+  <!-- Bamboo. -->
+  <g transform="translate(0 300)" fill="#007551">
+    <g>
+      <path d="M24 86l37-35 25 40-24-12-16 12 3-22z" fill="#15518c"/>
+      <path d="M25 34Q21 12 38 12q16 0 15 18l19-10-6 14 23-6q-5 35-36 39-37 7-28-33z"/>
+      <path d="M20 36L9 30l16-6zM31 32q-15 26 8 32l7-6z" fill="#d92332"/>
+      <path d="M40 44l33-6Q67 55 46 56z" fill="#45b053"/>
+      <path d="M37 37l14 21 17-9M58 65l15 18" fill="none" stroke="#fffdf1" stroke-width="3"/>
+      <circle cx="35" cy="24" r="5" fill="#fffdf1"/><circle cx="34" cy="24" r="2.7" fill="#132b40"/>
+    </g>
+    <g transform="translate(150 50) scale(1.66)">
+      <use xlink:href="#stick" y="-13.5"/><use xlink:href="#stick" y="13.5"/>
+    </g>
+    <g transform="translate(250 50) scale(1.5)">
+      <use xlink:href="#stick" y="-15"/><use xlink:href="#two-sticks" y="14"/>
+    </g>
+    <g transform="translate(350 50) scale(1.54)">
+      <use xlink:href="#two-sticks" y="-14"/><use xlink:href="#two-sticks" y="14"/>
+    </g>
+    <g transform="translate(450 50) scale(1.35)">
+      <use xlink:href="#stick" x="-21" y="-15"/><use xlink:href="#stick" x="21" y="-15"/>
+      <use xlink:href="#stick" fill="#d92332"/>
+      <use xlink:href="#stick" x="-21" y="15"/><use xlink:href="#stick" x="21" y="15"/>
+    </g>
+    <g transform="translate(550 50) scale(1.33)">
+      <use xlink:href="#three-sticks" y="-15"/><use xlink:href="#three-sticks" y="15"/>
+    </g>
+    <g transform="translate(650 50) scale(1.06)">
+      <use xlink:href="#stick" y="-27" fill="#d92332"/><use xlink:href="#three-sticks"/><use xlink:href="#three-sticks" y="27"/>
+    </g>
+    <g transform="translate(750 50) scale(1.15)">
+      <use xlink:href="#stick" transform="translate(-25 -19) rotate(25)"/><use xlink:href="#stick" transform="translate(25 -19) rotate(-25)"/>
+      <use xlink:href="#stick" transform="translate(-11 -11) rotate(-25)" fill="#15518c"/><use xlink:href="#stick" transform="translate(11 -11) rotate(25)" fill="#15518c"/>
+      <use xlink:href="#stick" transform="translate(-25 19) rotate(-25)"/><use xlink:href="#stick" transform="translate(25 19) rotate(25)"/>
+      <use xlink:href="#stick" transform="translate(-11 11) rotate(25)" fill="#15518c"/><use xlink:href="#stick" transform="translate(11 11) rotate(-25)" fill="#15518c"/>
+    </g>
+    <g transform="translate(850 50) scale(1.07)">
+      <use xlink:href="#three-sticks" y="-27"/><use xlink:href="#three-sticks"/><use xlink:href="#three-sticks" y="27"/>
+      <use xlink:href="#stick" y="-27" fill="#d92332"/><use xlink:href="#stick" fill="#d92332"/><use xlink:href="#stick" y="27" fill="#d92332"/>
+    </g>
+  </g>
+
+  <!-- Seasons and flowers: reserved for future levels. -->
+  <g transform="translate(0 400)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g>
+      <path d="M73 18l8-6v20" stroke="#d62736" stroke-width="6"/>
+      <path d="M11 48l10-5q4-12 16-8Q49 16 66 12L51 38l8-2-7 10q8 4 36-7L68 56l16 24-31-17Q26 62 21 51Z" fill="#19364a"/>
+      <path d="M38 52Q58 56 60 88Q39 79 33 56Z" fill="#1975b1"/>
+      <path d="M21 50l14-1 5 12Q26 59 21 50" fill="#d62736"/>
+      <circle cx="28" cy="43" r="2.6" fill="#fffaf0"/>
+      <path d="M13 88q0-20 19-23Q30 83 13 88M14 89q13-16 28-6Q29 92 14 89" fill="#086c53"/>
+    </g>
+    <g transform="translate(100 0)">
+      <path d="M72 17c2-9 18-5 12 3L72 32h14" stroke="#d62736" stroke-width="5.5"/>
+      <path d="M46 56v23" stroke="#086c53" stroke-width="5"/>
+      <path d="M14 76q20-12 46-5L49 79l23-5C111 91 12 97 14 76" fill="#086c53"/>
+      <path d="M47 62Q8 65 12 30q19 1 35 20 11-14 35-10Q77 64 47 62" fill="#d62755"/>
+      <path d="M47 58Q21 55 26 22l16 14L47 13Q63 31 56 42l15-7Q68 55 47 58" fill="#ff8291" stroke="#d62755" stroke-width="3"/>
+      <path d="M40 46q7-7 14 0l-7 7Z" fill="#ffd14d"/>
+    </g>
+    <g transform="translate(200 0)">
+      <path d="M72 13h13L75 22q10-3 10 4 0 10-14 5" stroke="#d62736" stroke-width="5.5"/>
+      <path d="M35 87l14-31" stroke="#975128" stroke-width="6"/>
+      <path d="M44 70L15 65l7-7-10-13 17 2-6-25 17 13 13-24 5 25 10-4-3 14 23-4-14 18 5 7-21 1 4 11Z" fill="#d62736"/>
+      <path d="M44 70l7-40M27 55l18 8 24-10" stroke="#ffa935" stroke-width="4"/>
+    </g>
+    <g transform="translate(300 0)">
+      <path d="M81 12L71 26h15m-4-7v13" stroke="#d62736" stroke-width="5.5"/>
+      <path d="M45 21v66M16 37l58 34M16 71l58-34" stroke="#1975b1" stroke-width="7"/>
+      <path d="M34 24l11 10 11-10M34 84l11-10 11 10M14 48l14-4-3-14M65 30l-3 14 14 4M14 60l14 4-3 14M65 78l-3-14 14-4" stroke="#1975b1" stroke-width="5"/>
+      <circle cx="45" cy="54" r="8" fill="#b5effc" stroke="#195582" stroke-width="4"/>
+    </g>
+    <g transform="translate(400 0)">
+      <path d="M73 18l8-6v20" stroke="#1975b1" stroke-width="6"/>
+      <path d="M15 86L42 66 52 39 62 23M44 63l28-7M39 66L24 49" stroke="#593d32" stroke-width="7"/>
+      <path d="M15 57C6 47 19 39 23 44C26 31 40 38 36 47C49 49 43 63 34 59C35 71 20 72 22 61Z M40 34C24 19 41 14 45 21C51 6 66 15 59 26C75 27 66 44 56 39C55 54 36 49 43 38Z M59 64C44 53 57 43 65 51C70 35 85 46 78 55C94 55 89 73 77 68C75 84 58 79 63 68Z" fill="#d62736"/>
+      <g fill="#ffd14d"><circle cx="28" cy="52" r="5"/><circle cx="50" cy="31" r="6"/><circle cx="70" cy="61" r="6"/></g>
+    </g>
+    <g transform="translate(500 0)">
+      <path d="M72 17c2-9 18-5 12 3L72 32h14" stroke="#1975b1" stroke-width="5.5"/>
+      <path d="M38 42Q61 65 53 87" stroke="#086c53" stroke-width="5"/>
+      <path d="M49 89Q40 55 12 57Q25 67 36 88M48 89Q46 47 87 40Q62 56 59 88M57 89Q63 65 87 67Q74 76 69 89" fill="#086c53"/>
+      <path d="M38 35C14 2 55 5 45 34C68 3 80 38 49 40C70 53 45 63 42 46C34 67 15 52 32 42C4 47 6 16 38 35" fill="#6654bb"/>
+      <circle cx="40" cy="39" r="7" fill="#ffc940"/>
+    </g>
+    <g transform="translate(600 0)">
+      <path d="M72 13h13L75 22q10-3 10 4 0 10-14 5" stroke="#1975b1" stroke-width="5.5"/>
+      <path d="M33 84l3-19m1-9 4-18m2-9 3-13" stroke="#368946" stroke-width="11"/>
+      <path d="M36 63l30-24M42 36L21 24" stroke="#086c53" stroke-width="4"/>
+      <path d="M33 37Q12 38 12 12Q30 15 33 37M32 36Q33 54 12 66Q11 43 32 36M48 55Q40 27 64 18Q65 39 48 55M53 51Q73 32 89 41Q80 55 53 51M52 54Q80 52 86 78Q65 74 52 54M51 56Q67 71 51 89Q43 70 51 56" fill="#086c53"/>
+    </g>
+    <g transform="translate(700 0)">
+      <path d="M81 12L71 26h15m-4-7v13" stroke="#1975b1" stroke-width="5.5"/>
+      <path d="M46 59v28" stroke="#086c53" stroke-width="6"/>
+      <path d="M46 88Q25 91 13 67Q39 66 46 88M48 88Q54 64 85 62Q76 89 48 88" fill="#086c53"/>
+      <path d="M36 23Q45 1 54 23Q73 14 65 34Q90 37 69 50Q82 68 58 62Q53 83 41 66Q23 81 25 58Q5 57 21 43Q5 28 27 32Q23 12 36 23Z" fill="#ffc336" stroke="#d97512" stroke-width="3.5"/>
+      <circle cx="45" cy="44" r="13" fill="#d24124"/>
+      <circle cx="45" cy="44" r="6" fill="#fff39c"/>
+    </g>
+  </g>
+</svg>
